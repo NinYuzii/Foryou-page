@@ -1,0 +1,150 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+
+
+.winbackground{
+	background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fget.wallhere.com%2Fphoto%2Fsunlight-hill-grass-sky-field-green-hills-horizon-Windows-XP-Microsoft-Windows-plateau-cloud-grassland-pasture-meadow-plain-lawn-prairie-habitat-computer-wallpaper-sport-venue-grass-family-33549.jpg&f=1&nofb=1&ipt=52c001401b744a0bb6ff2b6723d1e64e52c7b51fde534774952ce6cedf7be55c&ipo=images');
+	background-repeat: no-repeat;
+	position: relative;
+	background-position: center;
+ 	background-size: 100% 100vh;
+	min-height: 100vh;
+}
+
+.trashcan{
+	height: 100px;
+	width: 100px;
+	position: absolute;
+	top: 40px;
+	left: 30px;
+	text-align: center;
+}
+
+.trashcan img{
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+.trashcan p{
+	color: white;
+	margin-top: 5;
+}
+
+
+.fileimage{
+	height: 100px;
+	width: 100px;
+	position: absolute;
+	top: 180px;
+	left: 30px;
+}
+
+.fileimage img{
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+.fileimage p{
+	color: white;
+	margin-top: 5;
+	width: 140px;
+}
+
+.filebutton {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100px;
+    height: 100px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.taskbar{
+	height: 40px;
+	width: 100%;
+	position: absolute;
+	bottom: 0px;
+	background-color: blue;
+
+}
+
+.taskbar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-color: blue;
+}
+
+.startbutton {
+    position: absolute;
+    left: 0 !important;
+    right: auto;
+    width: 120px;
+    height: 100%;
+    object-fit: contain;
+}
+
+.taskbar button{
+	cursor: pointer;
+	position: absolute;
+	left: 0;
+	top: 0;
+	background: transparent;
+	width: 120px;
+	height: 100%;
+	border: none;
+}
+
+.escondido{
+	display: none;
+}
+
+.vs{
+	cursor: pointer;
+	position: absolute;
+	left: 15px;
+	top: 170px;
+	background: transparent;
+	width: 140px;
+	height: 48px;
+	border: none;
+}
+.tux{
+	cursor: pointer;
+	position: absolute;
+	left: 276px;
+	top: 110px;
+	background: transparent;
+	width: 170px;
+	height: 48px;
+	border: none;
+}
+.smh{
+	cursor: pointer;
+	position: absolute;
+	left: 276px;
+	top: 290px;
+	background: transparent;
+	width: 170px;
+	height: 48px;
+	border: none;
+}
+#menu{
+	height: 623px;
+	width: 500px;
+	position: absolute;
+	bottom: 40px;
+	left: 0px;
+	background-color: white;
+}
+
+
